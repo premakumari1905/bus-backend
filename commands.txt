@@ -1,0 +1,43 @@
+Microsoft Windows [Version 10.0.26100.4946]
+(c) Microsoft Corporation. All rights reserved.
+
+C:\Users\prema>git --version
+git version 2.51.0.windows.1
+
+C:\Users\prema>cd C:\Users\prema\OneDrive\Desktop\BusBackend
+
+C:\Users\prema\OneDrive\Desktop\BusBackend>git add .
+
+C:\Users\prema\OneDrive\Desktop\BusBackend>git commit -m "Initial commit of Bus Tracker backend"
+On branch main
+nothing to commit, working tree clean
+
+C:\Users\prema\OneDrive\Desktop\BusBackend>git remote add origin https://github.com/premakumari1905/bus-backend.git
+error: remote origin already exists.
+
+C:\Users\prema\OneDrive\Desktop\BusBackend>git branch -M main
+
+C:\Users\prema\OneDrive\Desktop\BusBackend>git push -u origin main
+info: please complete authentication in your browser...
+Enumerating objects: 1009, done.
+Counting objects: 100% (1009/1009), done.
+Delta compression using up to 8 threads
+Compressing objects: 100% (939/939), done.
+Writing objects: 100% (1009/1009), 1.08 MiB | 484.00 KiB/s, done.
+Total 1009 (delta 167), reused 0 (delta 0), pack-reused 0 (from 0)
+remote: Resolving deltas: 100% (167/167), done.
+To https://github.com/premakumari1905/bus-backend.git
+ * [new branch]      main -> main
+branch 'main' set up to track 'origin/main'.
+
+C:\Users\prema\OneDrive\Desktop\BusBackend>postgresql://bus_tracker_user:g5cRTWgwUIfksq8JDTZoLU82dLSGKkJ3@dpg-d32nchmmcj7s739ohbt0-a/bus_tracker
+'postgresql:' is not recognized as an internal or external command,
+operable program or batch file.
+
+C:\Users\prema\OneDrive\Desktop\BusBackend>psql --version
+'psql' is not recognized as an internal or external command,
+operable program or batch file.
+
+C:\Users\prema\OneDrive\Desktop\BusBackend>psql --version
+'psql' is not recognized as an internal or external command,
+operable program or batch file.

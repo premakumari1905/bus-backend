@@ -1,0 +1,5 @@
+host:dpg-d32nchmmcj7s739ohbt0-a
+port:5432
+database name:bus_tracker
+username:bus_tracker_user
+password:g5cRTWgwUIfksq8JDTZoLU82dLSGKkJ3
